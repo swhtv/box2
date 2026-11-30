@@ -96,13 +96,7 @@
 {"name":"🌍壹帆|華哥","key":"Aiyf","type":3,"jar": "https://zl.wpscdn.cn/2026/07/07/space_img/9af89f8b-9551-498f-b334-52a0b87232d3.png;md5;6c8de95358c44028f77ddab7f7d18407","api":"csp_AiyfAmns","searchable":1,"quickSearch":1,"changeable":0},
 {"name":"📡Bili|Live華哥","key":"Bilive","type":3,"jar": "https://zl.wpscdn.cn/2026/07/07/space_img/9af89f8b-9551-498f-b334-52a0b87232d3.png;md5;6c8de95358c44028f77ddab7f7d18407","api":"csp_BiliveAmns","searchable":1,"quickSearch":1,"changeable":0,"style":{"type":"rect","ratio":1.433}},
 
-      {
-            "key": "金牌",
-            "name": "華哥-金牌",
-            "type": 3,
-            "api": "csp_Jpys",
-            "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-        },
+  
 
 		{"key": "ikun", "name": "爱坤華哥", "type": 1, "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json", "searchable": 1, "quickSearch": 1, "filterable": 1},
       		{"key": "ttzy", "name": "天天華哥", "type": 1, "api": "https://api.1080zyku.com/inc/apijson.php", "searchable": 1, "quickSearch": 1, "filterable": 1},
@@ -116,47 +110,7 @@
             "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
         },
 
-{
-            "name": "華哥-杜北",
-            "key": "Dubk",
-            "type": 3,
-  "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_DubkAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "Dubk"
-        },
-        {
-            "name": "華哥-伊外",
-            "key": "YIys",
-            "type": 3,
-  "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_YIysAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1
-        },
-        {
-            "name": "華哥-韩剧",
-            "key": "Hxq",
-            "type": 3,
-  "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_HxqAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1
-        },
-{
-            "name": "華哥-金牌┃秒播",
-            "key": "JinPai",
-            "type": 3,
-  "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_JinPaiAmns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1
-        },
+
 
 
 {
@@ -174,17 +128,7 @@
 {"key":"360短剧","name":"華哥360┆短剧","type":1,"api":"https://360zyzz.com/api.php/provide/vod","searchable":1,"changeable":1,"categories":["爽文短剧","年代穿越","重生民国","现代都市","女频恋爱","成长逆袭","古装仙侠"]},	
 
 
- {
-            "name": "華哥-王子短剧",
-            "key": "HHkk",
-            "type": 3,
-"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_HHkkAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 1,
-            "genre": "shortdrama"
-        },
+
         {
             "name": "華哥-盒马┃短剧",
             "key": "Hema",
@@ -240,51 +184,9 @@
             "changeable": 1,
             "genre": "shortdrama"
         },
- {
-            "name": "華哥-师兄",
-            "key": "AppV7Dsx",
-            "type": 3,
-"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_AppV7Amns",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "AppV7Dsx"
-        },
 
-{
-            "key": "Douban",
-            "name": "華哥-Douban",
-            "type": 3,
-            "api": "csp_NewDouBanGuard",
-            "indexs": 1,
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
-        },
- {
-            "key": "WexAiYueYue",
-            "name": "華哥-闪电",
-            "type": 3,
-"jar": "http://oss4liview.moji.com/thd_file/2026/11/24/0684202079fbec343ec03f772b72e928.jpg;md5;d773eab0709f62b0077f8112765eb6d2",
 
-            "api": "csp_WexAiYueYueGuard",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 0
-        }, 
-{
-            "key": "WexAiWenCai",
-            "name": "華哥-文才",
-            "type": 3,
-"jar": "http://oss4liview.moji.com/thd_file/2026/11/24/0684202079fbec343ec03f772b72e928.jpg;md5;d773eab0709f62b0077f8112765eb6d2",
 
-            "api": "csp_WexAiWenCaiGuard",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 0
-        }, 
 
 	{
 			"key": "索尼 资源",
@@ -295,23 +197,6 @@
 			"searchable": 1,
 			"quickSearch": 1
 		},
-
-{ "name": "華哥-南瓜", "key": "AppV7Mtq", "type": 3, "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008", "api": "csp_AppV7Amns", "searchable": 1, "quickSearch": 1, "changeable": 1, "ext": "AppV7Mtq" },
-
- { "name": "華哥-冬瓜", "key": "AppV7Llq", "type": 3,"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008", "api": "csp_AppV7Amns", "searchable": 1, "quickSearch": 1, "changeable": 1, "ext": "AppV7Llq" },
-
- { "name": "華哥-香瓜", "key": "AppV7Xhr", "type": 3, "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008","api": "csp_AppV7Amns", "searchable": 1, "quickSearch": 1, "changeable": 1, "ext": "AppV7Xhr" },
-
-{ "name": "華哥-1短剧", "key": "HHkk", "type": 3, "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008","api": "csp_HHkkAmns", "searchable": 0, "quickSearch": 0, "changeable": 1, "genre": "shortdrama" }, 
-
-{ "name": "華哥-2短剧", "key": "Bddj", "type": 3, "jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008","api": "csp_BddjAmns", "searchable": 1, "quickSearch": 1, "changeable": 1, "genre": "shortdrama" },
-
- { "name": "華哥-3短剧", "key": "Wgdj", "type": 3,"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008", "api": "csp_WgdjAmns", "searchable": 1, "quickSearch": 1, "changeable": 1, "genre": "shortdrama" }, 
-
-{ "name": "華哥-4短剧", "key": "Qmdj", "type": 3,"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008", "api": "csp_QmdjAmns", "searchable": 1, "quickSearch": 1, "changeable": 1, "genre": "shortdrama" },
-
- { "name": "華哥-5短剧", "key": "Xydj", "type": 3,"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008", "api": "csp_XydjAmns", "searchable": 1, "quickSearch": 1, "changeable": 1, "genre": "shortdrama" },
-
 
       {
             "key": "牛牛",
@@ -416,7 +301,7 @@
    	 },
   
 
-   {"key":"光速资源","name":"光速资源 華哥","type":1,"api":"https://api.guangsuapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1},
+
       {"key":"新浪资源","name":"新浪资源 華哥","type":1,"api":"http://api.xinlangapi.com/xinlangapi.php/provide/vod/","searchable":1,"quickSearch":1},   
 
 
@@ -453,7 +338,7 @@
 
 	  
 
-{"key":"机器人","name":"机器SW","type":3,"api":"csp_Ikanbot","searchable":1,"quickSearch":1,"changeable":1,"ext":"https://v.aikanbot.com"},
+
 {"key":"csp_hmhd","name":"河马SW","type":3,"api":"csp_XBPQ","ext":{"分类url": "https://www.hemahd.com/tags/{cateId}-{area}-------{catePg}---{year}.html","分类":"电影&电视剧&动漫&综艺","分类值": "1&2&3&4"}},
 {"key":"csp_ipianba","name":"片吧SW","type":3,"api":"csp_XBPQ","ext":{"分类url": "https://www.ipianba.com/class/{cateId}-{area}-{by}--{lang}----{catePg}---{year}.html","分类":"电影$1#剧集$2#动漫$3#综艺$4"}},
 	    
@@ -528,155 +413,9 @@
 	
 
 
-
-		{
-			"key": "jhzb",
-			"name": "聚合直播 華哥.py",
-			"type": 3,
-			"api": "https://ghfast.top/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/py/聚合直播.py"
-		},
-		{
-           "key": "央视网页",
-           "name": "[直播]央视网页直播  華哥.js",
-           "type": 3,
-           "jar": "https://ghfast.top/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/jar_js/WvSpider.jar",
-           "api": "csp_WvSpider",
-           "ext": "https://ghfast.top/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/jar_js/央视直播.js"
-        },
-
-	
-{
-			"key": "影子音乐",
-			"name": "影子音乐 華哥.py",
-			"type": 3,
-			"api": "https://ghfast.top/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/py/影子音乐.py"
-		},
-	
-		{
-			"key": "枫叶音乐",
-			"name": "枫叶音乐 華哥.py",
-			"type": 3,
-			"api": "https://ghfast.top/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/py/枫叶音乐.py"
-		},
-
-
-
- {
-      "name": "📦①线┃華哥",
-      "key": "AppV7Fz",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Fz"
-    },
-    {
-      "name": "📦②线┃華哥",
-      "key": "AppV7Xy",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Xy"
-    },
-    {
-      "name": "📦③线┃華哥",
-      "key": "AppV7Zjdr",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Zjdr"
-    },
-    {
-      "name": "📦④线┃華哥",
-      "key": "AppV7Xyz",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Xyz"
-    },
-    {
-      "name": "📦⑤线┃華哥",
-      "key": "AppV7Xnm",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Xnm"
-    },
-    {
-      "name": "📦⑥线┃華哥",
-      "key": "AppV7Mtq",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Mtq"
-    },
-    {
-      "name": "📦⑦线┃華哥",
-      "key": "AppV7Llq",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Llq"
-    },
-    {
-      "name": "📦⑧线┃華哥",
-      "key": "AppV7Xsz",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Xsz"
-    },
-    {
-      "name": "📦⑨线┃華哥",
-      "key": "AppV7Xhr",
-      "type": 3,
- "jar": "https://nos.netease.com/vcloud-statistic/nrtc/17aeb464-6132-4b0e-9c1d-d3c3653c8c89.png;md5;34002829de835999f4d2b62b3e0d1cea",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "AppV7Xhr"
-    },
  {"key": "直播转点播","name": "SW華哥TV直播","type": 3,"searchable": 0,"api": "https://raw.githubusercontent.com/zengjian03/han/e5a42b3a5b162f95f4ded760ea4b7ae64c141c72/2/lib/live2vod.js","ext": "https://raw.githubusercontent.com/swhtv/111/refs/heads/main/live-json"},
 
-    {
-      "key": "豪华采集",
-      "name": "豪华｜SW采集",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "国产动漫",
-        "日韩动漫",
-        "国产剧"
-      ]
-    }
-
+{"key":"机器人","name":"机器SW","type":3,"api":"csp_Ikanbot","searchable":1,"quickSearch":1,"changeable":1,"ext":"https://v.aikanbot.com"}
    
       
  
